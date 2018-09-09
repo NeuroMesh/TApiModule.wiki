@@ -1,25 +1,24 @@
-Convert-TApiEpochToLocal
-Convert-TapiFromJson
-Convert-TApiSunToTrx
-Convert-TApiTrxToSun
-Get-TApiAccount
-Get-TApiBlock
-Get-TApiExchanges
-Get-TApiFullWitness
-Get-TApiLatestBlock
-Get-TApiLatestUniqueTransfers
-Get-TApiSettings
-Get-TApiSolidityWitness
-Get-TApiTopWallets
-Get-TApiTransaction
-Get-TApiTransfer
-Get-TApiTrxStats
-Get-TApiVoters
-Invoke-Flatten
-Invoke-TApiRequest
-New-TApiTip
-New-TApiTransferAsset
-Reset-Log
-Restart-TApiModule
-Set-TApiSettings
-Write-Log
+* [[Convert-TApiEpochToLocal]]
+* [[Convert-TapiFromJson]]
+* [[Convert-TApiSunToTrx]]
+* [[Convert-TApiTrxToSun]]
+* [[Get-TApiAccount]]
+* [[Get-TApiBlock]]
+* [[Get-TApiExchanges]]
+* [[Get-TApiFullWitness]]
+* [[Get-TApiLatestBlock]]
+* [[Get-TApiLatestUniqueTransfers]]
+* [[Get-TApiSettings]]
+* [[Get-TApiSolidityWitness]]
+* [[Get-TApiTopWallets]]
+* [[Get-TApiTransaction]]
+* [[Get-TApiTransfer]]
+* [[Get-TApiTrxStats]]
+* [[Get-TApiVoters]]
+* [[Invoke-Flatten]]
+* [[Invoke-TApiRequest]]
+* [[New-TApiTip]]
+* [[New-TApiTransferAsset]]
+* [[Reset-Log]]
+* [[Set-TApiSettings]]
+* [[Write-Log]]
